@@ -1,6 +1,5 @@
-'use strict';
 
-const { EOL } = require('os');
+const { EOL } = require('node:os');
 const ThreeWayMerger = require('three-way-merger');
 const rfc6902 = require('rfc6902-ordered');
 
