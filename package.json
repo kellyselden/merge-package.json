@@ -40,6 +40,7 @@
     "mocha-helpers": "^11.0.1",
     "standard-node-template": "8.1.0"
   },
+  "type": "module",
   "engines": {
     "node": ">=22.11"
   }
